@@ -26,3 +26,7 @@ infocus-weddings-react-clean/
   public/
     assets/
 ```
+
+## Off Campus Verification
+
+Off Campus Code: SU435Y
